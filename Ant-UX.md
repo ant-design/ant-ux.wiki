@@ -1,4 +1,4 @@
-![](https://t.alipayobjects.com/images/T1yplhXkhiXXXXXXXX.png)
+![](https://os.alipayobjects.com/rmsportal/rsMrkeBBgzXEeYg.svg)
 
 
 ### Introduction
@@ -19,7 +19,7 @@ Complementary Tools: OmniGraffle，Sketch
 * Import the file into your OmniGraffle. (If you do not have OminGraffle, please download one first)
 * Create a new canvas, and invoke Ant-UX from the library.
 
-It is very easy-to-use, and here is the[basic tutorial](http://beforweb.com/node/202).
+It is very easy-to-use, and here is the [basic tutorial](http://beforweb.com/node/202).
 
 ### Version History
 
